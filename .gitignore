@@ -1,0 +1,33 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Gradle / Kotlin / Android Studio build caches
+.gradle/
+build/
+app/build/
+.kotlin/
+.build-outputs/
+.cxx/
+captures/
+
+# Local environment & IDE files
+local.properties
+.idea/
+*.iml
+.aistudio/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Always keep Gradle wrapper and repository keystore backup
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+!gradlew
+!gradlew.bat
+!debug.keystore.base64
+
+output/

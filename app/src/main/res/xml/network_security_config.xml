@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Deny cleartext by default for all external APIs (Slack, Telegram, GitHub, Cloudflare).
+         LAN HTTP probing uses raw TCP sockets directly so private IP discovery works safely. -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

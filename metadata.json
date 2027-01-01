@@ -1,0 +1,6 @@
+{
+  "name": "networkscan",
+  "description": "Enterprise LAN/WAN scanner, network topology map, security risk audit, IP camera discovery, Wi-Fi Pro meter, and Cloudflare speed test.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
